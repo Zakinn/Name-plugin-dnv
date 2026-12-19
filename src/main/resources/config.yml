@@ -1,0 +1,31 @@
+# Configuracao do plugin NomePermanente
+tamanho-minimo: 3
+tamanho-maximo: 16
+
+# Regex de caracteres permitidos (padrao: letras com acento, numeros, _ e espaco)
+regex-permitido: "^[\\p{L}0-9_ ]+$"
+
+# Impede que dois jogadores escolham exatamente o mesmo nome (ignorando maiusculas/minusculas)
+bloquear-duplicados: true
+
+# Mensagens (suporta codigos de cor com &)
+mensagens:
+  titulo-escolher: "&eEscolha um nome para continuar"
+  subtitulo-escolher: "&7Use o comando: &f/nome <SeuNome>"
+  aviso-entrada: "&eBem-vindo! Antes de jogar, escolha seu nome permanente usando &f/nome <SeuNome>&e."
+  ja-possui-nome: "&cVocê já escolheu seu nome permanente (&f%nome%&c) e não pode alterá-lo."
+  uso-correto: "&cUse: &f/nome <SeuNome>"
+  tamanho-invalido: "&cO nome precisa ter entre &f%min%&c e &f%max%&c caracteres."
+  caracteres-invalidos: "&cUse apenas letras, números, espaços ou underline (_)."
+  nome-em-uso: "&cO nome &f\"%nome%\"&c já está sendo usado por outro jogador. Escolha outro."
+  confirmacao-titulo: "&eEsta escolha é &c&lPERMANENTE&e! Tem certeza de que deseja usar o nome &f\"%nome%\"&e?"
+  botao-confirmar: "&a&l[CONFIRMAR]"
+  botao-confirmar-hover: "&aClique para confirmar \"%nome%\" para sempre"
+  botao-negar: "&c&l[NEGAR]"
+  botao-negar-hover: "&cClique para escolher outro nome"
+  sucesso-chat: "&aNome permanente definido como &f%nome%&a! Bom jogo!"
+  sucesso-titulo: "&aNome definido!"
+  sucesso-subtitulo: "&f%nome%"
+  negado-chat: "&cEscolha cancelada. Digite &f/nome <SeuNome>&c novamente para continuar."
+  sem-pendente: "&cVocê não tem nenhum nome aguardando confirmação. Use &f/nome <SeuNome>&c."
+  comando-bloqueado: "&cEscolha um nome para continuar usando &f/nome <SeuNome>&c."

@@ -1,0 +1,23 @@
+name: NomePermanente
+version: 1.0.0
+main: br.com.nomepermanente.NomePermanente
+api-version: '1.20'
+description: Escolha de nome permanente ao entrar no servidor com confirmacao e exibicao no Tab.
+commands:
+  nome:
+    description: Escolhe seu nome permanente de exibicao.
+    usage: /nome <SeuNome>
+  nomeconfirmar:
+    description: Confirma a escolha do nome permanente.
+    usage: /nomeconfirmar
+  nomenegar:
+    description: Cancela a confirmacao e permite digitar outro nome.
+    usage: /nomenegar
+  nomereset:
+    description: Reseta o nome permanente de um jogador (Admin).
+    usage: /nomereset <jogador>
+    permission: nomepermanente.admin
+permissions:
+  nomepermanente.admin:
+    description: Permite resetar nomes permanentes de jogadores.
+    default: op
