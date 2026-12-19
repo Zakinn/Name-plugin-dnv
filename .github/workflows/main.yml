@@ -1,0 +1,19 @@
+name: Build NomePermanente
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - run: mvn clean package --batch-mode
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NomePermanente-1.20.1
+          path: target/NomePermanente-1.20.1.jar
